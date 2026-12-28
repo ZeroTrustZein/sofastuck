@@ -1,0 +1,141 @@
+{
+  "id": "warm-modern",
+  "name": "Warm modern",
+  "line": "Honey oak, cream walls, rust and sage.",
+  "colours": {
+    "outside": "#bfb09b",
+    "wall_tops": "#2e2b28",
+    "trim": "#f7f4ed",
+    "doors": "#f4f1ea",
+    "front_door": "#3d5550",
+    "ceiling": "#f7f4ee",
+    "wood": "#c19d73",
+    "dark_wood": "#7a5a42",
+    "metal": "#c2995a",
+    "cabinets": "#e6dfd2",
+    "kitchen": "#7f8b7c",
+    "worktop": "#eee9e0",
+    "splash": "#dfe3da",
+    "bath": "#f6f5f1",
+    "bath_cabinet": "#c9a57c",
+    "curtains": "#efe8da",
+    "leather": "#a86a42",
+    "lacquer": "#3a2c22",
+    "linen": "#e9e2d4",
+    "duvet": "#eeeae2",
+    "pots": "#d8cbb8",
+    "towels": "#f0ebe0",
+    "towels_2": "#b8694a",
+    "lamps": "#f6dcae",
+    "lamp_shades": "#2d3331",
+    "leaves": "#54703f",
+    "leaves_2": "#6f8a4c",
+    "books": ["#b4532f", "#e6dcc6", "#3f5a63", "#c9a14f", "#7c8a70"]
+  },
+  "textiles": [
+    {
+      "main": "#8c9486",
+      "accent": "#b4623c",
+      "second": "#c9b48f"
+    },
+    {
+      "main": "#b9ae9c",
+      "accent": "#5f7469",
+      "second": "#c98f5a"
+    },
+    {
+      "main": "#6d7f88",
+      "accent": "#c78a4d",
+      "second": "#d9c9ad"
+    },
+    {
+      "main": "#a79a88",
+      "accent": "#7b4b3a",
+      "second": "#b7a26f"
+    }
+  ],
+  "floors": {
+    "default": {
+      "pattern": "boards",
+      "colour": "#c19d73"
+    },
+    "living": {
+      "pattern": "herringbone",
+      "colour": "#b0804f"
+    },
+    "dining": {
+      "pattern": "herringbone",
+      "colour": "#b0804f"
+    },
+    "hall": {
+      "pattern": "herringbone",
+      "colour": "#b0804f"
+    },
+    "kitchen": {
+      "pattern": "tiles",
+      "colour": "#cdc6ba",
+      "size": "60 cm"
+    },
+    "bath": {
+      "pattern": "checks",
+      "colour": "#e9dfcf",
+      "second": "#c08463",
+      "size": "20 cm"
+    }
+  },
+  "walls": {
+    "default": {
+      "colour": "#f2ece1"
+    },
+    "dining": {
+      "colour": "#e7d8c2"
+    },
+    "bedroom": {
+      "colour": "#dcddcf"
+    },
+    "child": {
+      "colour": "#f0e0c8"
+    },
+    "bath": {
+      "colour": "#efe4d5",
+      "low": {
+        "pattern": "tiles",
+        "colour": "#c98d6c",
+        "height": "125 cm"
+      }
+    }
+  },
+  "rugs": [
+    {
+      "pattern": "diamonds",
+      "colours": ["#ded3c1", "#b06848", "#465458"]
+    },
+    {
+      "pattern": "stripes",
+      "colours": ["#e5ded1", "#788470", "#b2a086"]
+    }
+  ],
+  "art": {
+    "pattern": "shapes",
+    "colours": ["#efe6d8", "#c26a45", "#2f4a4f", "#e0b27a"]
+  },
+  "light": {
+    "day": "#ffffff",
+    "strength": 1
+  },
+  "makes": {},
+  "extras": [
+    {
+      "piece": "grasses",
+      "rooms": ["living", "hall"]
+    },
+    {
+      "piece": "blanketladder",
+      "rooms": ["bedroom"]
+    },
+    {
+      "piece": "baskets",
+      "rooms": ["bedroom", "living"]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "plan": "../modern-flat/plan.json",
+  "room": "living",
+  "item": {
+    "name": "Deep sofa",
+    "kind": "sofa",
+    "width": "240 cm",
+    "depth": "100 cm",
+    "height": "90 cm",
+    "source": "made-up example"
+  }
+}

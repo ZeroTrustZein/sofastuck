@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{{TITLE}}</title>
+<!-- {{NOTICE}} -->
+<style>
+:root{--ink:#2b2723;--soft:#756c61;--card:rgba(252,249,244,.9);--line:rgba(60,45,30,.14);--hot:#b4552f;color-scheme:light}
+body.eve{--ink:#f3ede3;--soft:#b3a99b;--card:rgba(28,28,33,.84);--line:rgba(255,240,220,.16);--hot:#f0a56b;color-scheme:dark}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;overflow:hidden;background:#ddd5c9;color:var(--ink);font:500 14px/1.45 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+canvas#c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;outline:none;cursor:grab}
+canvas#c:active{cursor:grabbing}
+button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer}
+button:focus-visible{outline:2px solid var(--hot);outline-offset:2px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+#head{position:fixed;left:max(20px,env(safe-area-inset-left));top:max(18px,env(safe-area-inset-top));max-width:min(420px,60vw);pointer-events:none}
+#head h1{font:600 21px/1.2 ui-serif,Georgia,"Times New Roman",serif;margin:0;letter-spacing:-.01em}
+#head p{margin:3px 0 0;color:var(--soft);font-size:13px}
+#room{position:fixed;left:50%;top:max(20px,env(safe-area-inset-top));transform:translateX(-50%);padding:8px 16px;font-size:15px;transition:opacity .3s;pointer-events:none;white-space:nowrap;opacity:0}
+#room span{color:var(--soft);margin-left:8px;font-size:13px}
+#bar{position:fixed;left:50%;bottom:max(18px,env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;gap:4px;padding:5px;align-items:center}
+#bar button{height:40px;padding:0 14px;border-radius:8px;display:flex;align-items:center;gap:7px;white-space:nowrap;transition:background .15s}
+#bar button:hover{background:rgba(140,115,85,.15)}
+#bar button[aria-pressed=true]{background:var(--ink);color:#fff}
+body.eve #bar button[aria-pressed=true]{color:#201d1a}
+#bar i{width:1px;height:22px;background:var(--line);margin:0 4px}
+#bar svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+#map{position:fixed;right:max(18px,env(safe-area-inset-right));top:max(18px,env(safe-area-inset-top));padding:10px;width:216px;opacity:0;pointer-events:none;transition:opacity .4s}
+body.walk #head{padding:8px 13px;margin:-6px 0 0 -6px;background:var(--card);border-radius:12px}
+body.walk #map{opacity:1;pointer-events:auto}
+#map svg{display:block;width:100%;height:auto;max-height:240px}
+#map path.r{fill:rgba(150,125,95,.16);stroke:none;cursor:pointer;transition:fill .15s}
+#map path.r:hover{fill:rgba(180,85,47,.3)}#map path.r.on{fill:rgba(180,85,47,.42)}
+#map path.w{fill:var(--ink)}#map text{font-size:.36px;fill:var(--ink);text-anchor:middle;pointer-events:none}
+#floors{display:flex;gap:4px;margin-bottom:8px}#floors button{flex:1;padding:4px 6px;border-radius:6px;font-size:12px;border:1px solid var(--line)}#floors button[aria-pressed=true]{background:var(--ink);color:#fff}body.eve #floors button[aria-pressed=true]{color:#201d1a}
+#about{position:fixed;left:max(18px,env(safe-area-inset-left));bottom:max(18px,env(safe-area-inset-bottom));font-size:13px;color:var(--soft)}
+#about summary{cursor:pointer;list-style:none;padding:9px 13px;color:var(--ink)}#about summary::-webkit-details-marker{display:none}
+#about div{width:min(330px,calc(100vw - 36px));max-height:46vh;overflow:auto;padding:2px 14px 12px}
+#about h2{font-size:13px;color:var(--ink);margin:10px 0 3px}#about ul{margin:0;padding-left:16px}#about li{margin:3px 0}
+#hint{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);padding:9px 15px;opacity:0;transition:opacity .5s;pointer-events:none;text-align:center;font-size:13px}
+#stick{position:fixed;left:26px;bottom:92px;width:112px;height:112px;border-radius:50%;border:1.5px solid rgba(255,255,255,.65);background:rgba(40,30,20,.18);touch-action:none;display:none}
+#stick b{position:absolute;left:33px;top:33px;width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.88);box-shadow:0 3px 12px rgba(0,0,0,.25)}
+body.walk.touch #stick{display:block}
+#labels{position:fixed;inset:0;pointer-events:none;overflow:hidden;transition:opacity .4s;opacity:0}body.plan #labels{opacity:1}
+#labels div{position:absolute;transform:translate(-50%,-50%);text-align:center;font-size:13px;line-height:1.25;font-weight:600;color:#2b2723;background:rgba(255,252,247,.86);padding:3px 8px;border-radius:6px;white-space:nowrap}
+#labels small{display:block;font-weight:500;color:#756c61;font-size:11.5px}
+#fail{position:fixed;inset:0;display:none;place-items:center;padding:30px;text-align:center;background:#eee7dc}
+#wait{position:fixed;inset:0;display:grid;place-items:center;background:#ddd5c9;color:#756c61;transition:opacity .5s;z-index:9}
+@media (max-width:760px){
+ #bar button span{display:none}#bar button{padding:0 11px}#bar{gap:1px}#bar i{margin:0 1px}
+ #head h1{font-size:17px}#head p{font-size:12px}#map{width:132px;padding:7px}#room{top:auto;bottom:74px;font-size:14px;padding:6px 13px}
+ #about{bottom:auto;top:calc(max(18px,env(safe-area-inset-top)) + 50px)}#about summary{padding:5px 10px;font-size:12px}
+ #labels div{font-size:11px;padding:2px 5px}#labels small{font-size:10px}#hint{bottom:222px;width:max-content;max-width:88vw}
+ body.walk #about{display:none}body.walk #head{max-width:calc(100vw - 190px)}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="c" tabindex="0" aria-label="3D view of the home"></canvas>
+<div id="labels"></div>
+<div id="head"><h1></h1><p></p></div>
+<div id="room" class="card" role="status"></div>
+<nav id="map" class="card" aria-label="Rooms"><div id="floors"></div><svg></svg></nav>
+<details id="about" class="card"><summary>About this model</summary><div></div></details>
+<div id="hint" class="card"></div>
+<div id="stick"><b></b></div>
+<nav id="bar" class="card" aria-label="View">
+ <button data-mode="doll" title="Dollhouse"><svg viewBox="0 0 20 20"><path d="M3 8l7-5 7 5v9H3zM3 12h7M10 8v9"/></svg><span>Dollhouse</span></button>
+ <button data-mode="walk" title="Walk"><svg viewBox="0 0 20 20"><circle cx="11" cy="3.4" r="1.6"/><path d="M8 18l2-5 2 2v3M10 13l1-5-3 1.5V12M11 8l2 2.5h2.5"/></svg><span>Walk</span></button>
+ <button data-mode="plan" title="Plan"><svg viewBox="0 0 20 20"><path d="M3 3h14v14H3zM3 10h6M12 3v6M12 13v4M12 10h5"/></svg><span>Plan</span></button><i></i>
+ <button id="eve" title="Day or evening" aria-pressed="false"><svg viewBox="0 0 20 20"><path d="M16 12.5A7 7 0 017.5 4 6.5 6.5 0 1016 12.5z"/></svg><span>Evening</span></button>
+ <button id="furn" title="Furniture" aria-pressed="true"><svg viewBox="0 0 20 20"><path d="M4 9V6a2 2 0 012-2h8a2 2 0 012 2v3M3 9.5v5h14v-5M5 14.5V17M15 14.5V17M6 11.5h8"/></svg><span>Furniture</span></button>
+ <button id="shot" title="Save a picture"><svg viewBox="0 0 20 20"><path d="M3 6h3l1.4-2h5.2L14 6h3v10H3z"/><circle cx="10" cy="11" r="3"/></svg><span>Picture</span></button>
+</nav>
+<div id="fail"></div><div id="wait">Building the home</div>
+<script type="application/json" id="files">{{FILES}}</script>
+<script>
+(async()=>{const fail=m=>{document.getElementById('wait').remove();const f=document.getElementById('fail');f.style.display='grid';f.textContent=m};
+try{
+ const files=JSON.parse(document.getElementById('files').textContent),url={};
+ const open=async b=>{const r=new Blob([Uint8Array.from(atob(b),c=>c.charCodeAt(0))]).stream().pipeThrough(new DecompressionStream('gzip'));return await new Response(r).text()};
+ for(const[name,b]of files.code){let t=await open(b);t=t.replace(/(from\s*|import\s*)(['"])(?:\.\/)?([\w.-]+)\2/g,(m,a,q,n)=>url[n]?a+q+url[n]+q:m);url[name]=URL.createObjectURL(new Blob([t],{type:'text/javascript'}))}
+ const data=JSON.parse(await open(files.data));
+ const m=await import(url['viewer.js']);await m.start(data,url['plug.js']?await import(url['plug.js']):null);
+}catch(e){console.error(e);fail(/WebGL/i.test(e.message)?'This browser cannot show 3D. Try a recent Chrome, Edge, Firefox or Safari.':'This page needs a recent browser (Chrome, Edge, Firefox or Safari from 2023 or later). '+e.message)}})();
+</script>
+</body>
+</html>

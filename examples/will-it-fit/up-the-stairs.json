@@ -1,0 +1,12 @@
+{
+  "plan": "../blueprint-house/plan.json",
+  "room": "bedse",
+  "item": {
+    "name": "Chest of drawers",
+    "kind": "chest",
+    "width": "120 cm",
+    "depth": "50 cm",
+    "height": "80 cm",
+    "source": "made-up example"
+  }
+}

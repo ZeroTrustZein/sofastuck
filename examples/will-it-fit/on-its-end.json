@@ -1,0 +1,19 @@
+{
+  "plan": "../blueprint-house/plan.json",
+  "room": "living",
+  "item": {
+    "name": "Bulky sofa",
+    "kind": "sofa",
+    "width": "220 cm",
+    "depth": "100 cm",
+    "height": "88 cm",
+    "source": "made-up example"
+  },
+  "measured": {
+    "doors": {
+      "front": {
+        "width": "95 cm"
+      }
+    }
+  }
+}

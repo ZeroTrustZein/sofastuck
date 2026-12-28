@@ -1,0 +1,4 @@
+{
+  "plan": "../blueprint-house/plan.json",
+  "styles": ["warm-modern", "japanese-calm", "nineteen-seventies", "dark-and-moody", "bright-scandinavian"]
+}

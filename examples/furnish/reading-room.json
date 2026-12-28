@@ -1,0 +1,46 @@
+{
+  "plan": "../blueprint-house/plan.json",
+  "styles": [
+    {
+      "id": "reading-room-by-the-sea",
+      "name": "Reading room by the sea",
+      "line": "Deep teal, sand and driftwood, books on every wall.",
+      "from": "What would this look like as a cosy reading room by the sea?",
+      "base": "warm-modern",
+      "colours": {
+        "outside": "#7f9a9c", "wall_tops": "#f3ede0", "trim": "#f1eadb", "doors": "#2f5f66", "front_door": "#d98a3d", "ceiling": "#eef1ec",
+        "wood": "#b59c7d", "dark_wood": "#6d5a47", "metal": "#b98d4f", "cabinets": "#dfe5df", "kitchen": "#3f7378", "worktop": "#e9dfcb", "splash": "#a9cfc9",
+        "bath_cabinet": "#b59c7d", "curtains": "#e9dcc0", "leather": "#8a5a34", "duvet": "#dfe7e4", "pots": "#e2d3b5", "towels": "#e9dcc0", "towels_2": "#2f6f78", "lamp_shades": "#d98a3d",
+        "books": ["#1f5560", "#e6d5b0", "#c8643a", "#7fa9a5", "#8a5a34"]
+      },
+      "textiles": [
+        { "main": "#d9c49a", "accent": "#1f6570", "second": "#d9743d" },
+        { "main": "#7fa9a5", "accent": "#d9b36a", "second": "#1f5560" }
+      ],
+      "floors": { "default": { "pattern": "boards", "colour": "#b9a488", "size": "20 cm" }, "bath": { "pattern": "pebbles", "colour": "#cfc4ad" } },
+      "walls": {
+        "default": { "colour": "#e6eae0", "low": { "pattern": "planks", "colour": "#8fb3b2", "height": "100 cm" } },
+        "living": { "colour": "#23616b", "low": { "pattern": "planks", "colour": "#1c525b", "height": "100 cm" } },
+        "bedroom": { "colour": "#a9c7c5" },
+        "bath": { "colour": "#eef0e8", "low": { "pattern": "tiles", "colour": "#3f8a8f", "height": "140 cm" } }
+      },
+      "rugs": [{ "pattern": "stripes", "colours": ["#efe4cb", "#1f6570", "#d9743d"] }, { "pattern": "plain", "colours": ["#d9c49a", "#1f6570", "#d9743d"] }],
+      "art": { "pattern": "sea", "colours": ["#f1e7d0", "#1f6570", "#7fb0ad", "#e8a04c"] },
+      "light": { "day": "#fdfaf0", "strength": 1.0 },
+      "makes": { "armchair": "club", "lamp": "brass", "ceiling": "globe", "shelf": "ladder", "plant": "olive", "art": "pale" },
+      "extras": [
+        { "piece": "bookcase", "rooms": ["living", "bedroom", "dining", "hall"], "most": 5 },
+        { "piece": "globe", "rooms": ["living"] },
+        { "piece": "rocking chair", "rooms": ["bedroom"], "most": 2 },
+        { "piece": "baskets", "rooms": ["living"] }
+      ]
+    },
+    "warm-modern",
+    "japanese-calm"
+  ],
+  "edits": [
+    { "room": "bedsw", "do": "swap", "item": "wardrobe", "piece": "bookcase", "size": { "width": "150 cm" }, "note": "Lose the wardrobe in bedroom 2 and put a bookcase there" },
+    { "room": "living", "do": "move", "item": "armchair", "to": "window", "note": "Put a chair by the window to read in" },
+    { "room": "bednw", "do": "add", "piece": "grand piano", "note": "And a grand piano in bedroom 1" }
+  ]
+}

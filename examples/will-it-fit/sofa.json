@@ -1,0 +1,5 @@
+{
+  "plan": "../blueprint-house/plan.json",
+  "room": "living",
+  "item": { "name": "Sofa", "kind": "sofa", "width": "240 cm", "depth": "80 cm", "height": "70 cm", "source": "made-up example" }
+}

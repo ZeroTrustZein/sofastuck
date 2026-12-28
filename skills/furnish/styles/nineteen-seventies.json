@@ -1,0 +1,169 @@
+{
+  "id": "nineteen-seventies",
+  "name": "Nineteen-seventies",
+  "line": "Burnt orange, brown and mustard, shag and chrome.",
+  "colours": {
+    "outside": "#a8702c",
+    "wall_tops": "#5a321b",
+    "trim": "#6e4526",
+    "doors": "#8a5630",
+    "front_door": "#d2601a",
+    "ceiling": "#f3e6c8",
+    "wood": "#a3673a",
+    "dark_wood": "#5a321b",
+    "metal": "#d5d2ca",
+    "cabinets": "#a3673a",
+    "kitchen": "#d9721f",
+    "worktop": "#f1e3c1",
+    "splash": "#e9b13c",
+    "bath": "#93a35a",
+    "bath_cabinet": "#a3673a",
+    "curtains": "#dd9a2e",
+    "leather": "#8a4a22",
+    "lacquer": "#f3ead6",
+    "linen": "#f3e4c2",
+    "duvet": "#d2601a",
+    "pots": "#b5531c",
+    "towels": "#e2a332",
+    "towels_2": "#8a4a22",
+    "lamps": "#ffcf87",
+    "lamp_shades": "#e2701c",
+    "leaves": "#4b7a34",
+    "leaves_2": "#87a03a",
+    "books": ["#d2601a", "#e2a332", "#6a7a2f", "#5a321b", "#f1e3c1"]
+  },
+  "textiles": [
+    {
+      "main": "#8a4a22",
+      "accent": "#e0671a",
+      "second": "#e8ad34"
+    },
+    {
+      "main": "#c9861f",
+      "accent": "#8c3b1a",
+      "second": "#7d8a35"
+    },
+    {
+      "main": "#76802f",
+      "accent": "#e2a332",
+      "second": "#d2601a"
+    }
+  ],
+  "floors": {
+    "default": {
+      "pattern": "parquet",
+      "colour": "#a2683a"
+    },
+    "living": {
+      "pattern": "carpet",
+      "colour": "#c8581b"
+    },
+    "bedroom": {
+      "pattern": "carpet",
+      "colour": "#cf9a35"
+    },
+    "child": {
+      "pattern": "carpet",
+      "colour": "#7f8a3a"
+    },
+    "hall": {
+      "pattern": "checks",
+      "colour": "#f0dfb8",
+      "second": "#7a4322",
+      "size": "30 cm"
+    },
+    "kitchen": {
+      "pattern": "checks",
+      "colour": "#f3e2b8",
+      "second": "#dc7a24",
+      "size": "30 cm"
+    },
+    "bath": {
+      "pattern": "tiles",
+      "colour": "#6b4a28",
+      "size": "10 cm"
+    }
+  },
+  "walls": {
+    "default": {
+      "pattern": "rings",
+      "colour": "#ecc983",
+      "second": "#c9621f",
+      "third": "#6e3b1c"
+    },
+    "living": {
+      "pattern": "planks",
+      "colour": "#9b6238"
+    },
+    "hall": {
+      "pattern": "rings",
+      "colour": "#f0dcaa",
+      "second": "#d9882b",
+      "third": "#8a4a22"
+    },
+    "child": {
+      "pattern": "stripes",
+      "colour": "#f1e0ae",
+      "second": "#8f9a3f"
+    },
+    "kitchen": {
+      "colour": "#f0dca8"
+    },
+    "bath": {
+      "colour": "#f0dfb4",
+      "low": {
+        "pattern": "tiles",
+        "colour": "#a9b365",
+        "height": "150 cm"
+      }
+    }
+  },
+  "rugs": [
+    {
+      "pattern": "rings",
+      "colours": ["#f0dcae", "#7a3d1b", "#e2a332"]
+    },
+    {
+      "pattern": "rings",
+      "colours": ["#76802f", "#f0dcae", "#d2601a"]
+    }
+  ],
+  "art": {
+    "pattern": "rings",
+    "colours": ["#f3e4c2", "#d2601a", "#6a3a1c", "#e8ad34"]
+  },
+  "light": {
+    "day": "#fff0d2",
+    "strength": 0.97
+  },
+  "makes": {
+    "sofa": "blocks",
+    "armchair": "ball",
+    "coffee": "tulip",
+    "bed": "round",
+    "table": "tulip",
+    "lamp": "arc",
+    "pendant": "dome",
+    "ceiling": "globe",
+    "nightstand": "globe",
+    "plant": "big",
+    "wardrobe": "slats",
+    "rug": "round",
+    "art": "sun",
+    "stool": "cushion"
+  },
+  "extras": [
+    {
+      "piece": "records",
+      "rooms": ["living", "dining"]
+    },
+    {
+      "piece": "pouf",
+      "rooms": ["living", "bedroom", "child"]
+    },
+    {
+      "piece": "pouf",
+      "rooms": ["living"]
+    }
+  ]
+}

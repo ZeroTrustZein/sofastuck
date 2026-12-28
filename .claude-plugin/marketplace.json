@@ -1,0 +1,8 @@
+{
+  "name": "sofastuck",
+  "owner": { "name": "ZeroTrustZein" },
+  "metadata": { "description": "Will it fit? Skills that answer it from a floor plan, and turn the plan into a home you can walk through." },
+  "plugins": [
+    { "name": "sofastuck", "source": "./", "description": "Check from a floor plan whether a sofa or wardrobe fits and can be carried in, walk through the home in 3D in one offline HTML file, see it in other styles, and make a short video of it." }
+  ]
+}

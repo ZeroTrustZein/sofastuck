@@ -1,0 +1,152 @@
+{
+  "id": "japanese-calm",
+  "name": "Japanese calm",
+  "line": "Straw mats, low tables, paper light.",
+  "colours": {
+    "outside": "#39332d",
+    "wall_tops": "#4d3524",
+    "trim": "#6b4a32",
+    "doors": "#c9a272",
+    "front_door": "#5b3c26",
+    "ceiling": "#e6d9bf",
+    "wood": "#cda878",
+    "dark_wood": "#4b3222",
+    "metal": "#3a3632",
+    "cabinets": "#d9bd92",
+    "kitchen": "#c8a272",
+    "worktop": "#5b5a55",
+    "splash": "#4f5a55",
+    "bath": "#efece4",
+    "bath_cabinet": "#c79f6c",
+    "curtains": "#f3ecda",
+    "leather": "#3c4a5c",
+    "lacquer": "#1f1a18",
+    "linen": "#f1ebdd",
+    "duvet": "#ece4d2",
+    "pots": "#6f7468",
+    "towels": "#ece4d2",
+    "towels_2": "#33475f",
+    "lamps": "#ffedcb",
+    "lamp_shades": "#f3e6cb",
+    "leaves": "#3f6238",
+    "leaves_2": "#7b9a4a",
+    "books": ["#33475f", "#e8dfcb", "#7d5a3c", "#9aa27c", "#27302f"]
+  },
+  "textiles": [
+    {
+      "main": "#d8cdb4",
+      "accent": "#2f4a6b",
+      "second": "#8a9a78"
+    },
+    {
+      "main": "#cfc3a8",
+      "accent": "#33475f",
+      "second": "#b5543c"
+    }
+  ],
+  "floors": {
+    "default": {
+      "pattern": "boards",
+      "colour": "#c9a272",
+      "size": "12 cm"
+    },
+    "living": {
+      "pattern": "tatami",
+      "colour": "#bdb878",
+      "second": "#2f3b2c"
+    },
+    "bedroom": {
+      "pattern": "tatami",
+      "colour": "#bdb878",
+      "second": "#2f3b2c"
+    },
+    "child": {
+      "pattern": "tatami",
+      "colour": "#bdb878",
+      "second": "#5a3a2c"
+    },
+    "dining": {
+      "pattern": "tatami",
+      "colour": "#bdb878",
+      "second": "#2f3b2c"
+    },
+    "kitchen": {
+      "pattern": "boards",
+      "colour": "#a87f54",
+      "size": "12 cm"
+    },
+    "bath": {
+      "pattern": "pebbles",
+      "colour": "#55595a"
+    }
+  },
+  "walls": {
+    "default": {
+      "pattern": "posts",
+      "colour": "#eee3cb",
+      "second": "#55392a"
+    },
+    "hall": {
+      "pattern": "posts",
+      "colour": "#e6d8ba",
+      "second": "#55392a"
+    },
+    "kitchen": {
+      "colour": "#ece0c8"
+    },
+    "bath": {
+      "colour": "#e8dcc2",
+      "low": {
+        "pattern": "planks",
+        "colour": "#c39a66",
+        "height": "130 cm"
+      }
+    }
+  },
+  "rugs": [
+    {
+      "pattern": "plain",
+      "colours": ["#a9a37a", "#2f4a6b", "#d8cdb4"]
+    },
+    {
+      "pattern": "border",
+      "colours": ["#cfc6a2", "#2f4a6b", "#2f4a6b"]
+    }
+  ],
+  "art": {
+    "pattern": "ink",
+    "colours": ["#f3ecdc", "#26241f", "#b5402c", "#6f7a72"]
+  },
+  "light": {
+    "day": "#fff6e4",
+    "strength": 0.96
+  },
+  "makes": {
+    "sofa": "low",
+    "armchair": "floor",
+    "coffee": "low",
+    "bed": "platform",
+    "table": "low",
+    "lamp": "paper",
+    "pendant": "paper",
+    "ceiling": "paper",
+    "nightstand": "low",
+    "curtain": "panels",
+    "rod": "none",
+    "plant": "tidy",
+    "wardrobe": "grid",
+    "shelf": "open",
+    "art": "scroll",
+    "stool": "cushion"
+  },
+  "extras": [
+    {
+      "piece": "screen",
+      "rooms": ["living", "bedroom", "dining"]
+    },
+    {
+      "piece": "tokonoma",
+      "rooms": ["hall", "bedroom", "living"]
+    }
+  ]
+}

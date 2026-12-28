@@ -1,0 +1,133 @@
+{
+ "version": 1,
+ "title": "Three-room flat",
+ "image": "plan.png",
+ "units": "px",
+ "scale": {
+  "source": "door-width",
+  "references": [
+   { "label": "bedroom door", "a": [447, 654], "b": [447, 728], "length": "0.8 m" },
+   { "label": "living room door", "a": [838, 620], "b": [838, 695], "length": "0.8 m" },
+   { "label": "kitchen door", "a": [838, 749], "b": [838, 823], "length": "0.8 m" }
+  ]
+ },
+ "heights": {
+  "ceiling": 2.7
+ },
+ "floors": [
+  {
+   "id": "flat",
+   "name": "Flat",
+   "points": {
+    "A": [80, 195.5],
+    "B": [424, 195.5],
+    "C": [765.5, 195.5],
+    "K0": [80, 320.5],
+    "K": [141.1, 320.5],
+    "B2": [424, 320.5],
+    "X": [443.2, 320.5],
+    "M": [744.9, 319.5],
+    "D": [1187.5, 319.5],
+    "E": [1187.5, 686.5],
+    "F": [1290.5, 686.5],
+    "G": [1290.5, 996.4],
+    "H": [269.1, 996.4],
+    "I": [269.1, 744.9],
+    "I2": [269.1, 738.6],
+    "J": [141.1, 744.9],
+    "N": [446.3, 738.6],
+    "L": [444.6, 608.6],
+    "M2": [744.9, 608.6],
+    "O": [839.2, 608.6],
+    "P": [839.2, 705.4],
+    "Q": [1187.5, 705.4],
+    "R": [839.2, 835.7],
+    "S": [839.2, 996.4],
+    "T": [616.9, 835.7],
+    "U": [616.9, 996.4],
+    "V": [776.1, 835.7],
+    "W": [776.1, 996.4],
+    "Y": [269.1, 906.1],
+    "Z": [448, 906.1],
+    "N2": [448.4, 996.4],
+    "N1": [447.8, 835]
+   },
+   "walls": [
+    { "id": "w1", "a": "A", "b": "C", "thickness": 48, "kind": "outer" },
+    { "id": "w2", "a": "A", "b": "K0", "thickness": 34, "kind": "outer" },
+    { "id": "w3", "a": "K0", "b": "X", "thickness": 31, "kind": "outer" },
+    { "id": "w4", "a": "B", "b": "B2", "thickness": 66, "kind": "outer" },
+    { "id": "w5", "a": "X", "b": "N", "thickness": 27, "kind": "inner" },
+    { "id": "w6", "a": "C", "b": [765.5, 319.5], "thickness": 54, "kind": "outer" },
+    { "id": "w7", "a": "M", "b": "D", "thickness": 48, "kind": "outer" },
+    { "id": "w8", "a": "D", "b": "E", "thickness": 53, "kind": "outer" },
+    { "id": "w9", "a": "E", "b": "F", "thickness": 49, "kind": "outer" },
+    { "id": "w10", "a": "F", "b": "G", "thickness": 54, "kind": "outer" },
+    { "id": "w11", "a": "G", "b": "H", "thickness": 24, "kind": "outer" },
+    { "id": "w12", "a": "H", "b": "I", "thickness": 27, "kind": "outer" },
+    { "id": "w13", "a": "I", "b": "J", "thickness": 25, "kind": "outer" },
+    { "id": "w14", "a": "J", "b": "K", "thickness": 27, "kind": "outer" },
+    { "id": "w15", "a": "M", "b": "M2", "thickness": 12, "kind": "inner" },
+    { "id": "w16", "a": "L", "b": "O", "thickness": 12.5, "kind": "inner" },
+    { "id": "w17", "a": "O", "b": "S", "thickness": 13.7, "kind": "inner" },
+    { "id": "w18", "a": "P", "b": "Q", "thickness": 12, "kind": "inner" },
+    { "id": "w19", "a": "I2", "b": "N", "thickness": 13, "kind": "inner" },
+    { "id": "w20", "a": "N", "b": "N2", "thickness": 14, "kind": "inner" },
+    { "id": "w21", "a": "Y", "b": "Z", "thickness": 12, "kind": "inner" },
+    { "id": "w22", "a": "T", "b": "R", "thickness": 12, "kind": "inner" },
+    { "id": "w23", "a": "T", "b": "U", "thickness": 13, "kind": "inner" },
+    { "id": "w24", "a": "V", "b": "W", "thickness": 13, "kind": "inner" }
+   ],
+   "openings": [
+    { "id": "front", "type": "door", "wall": "w11", "at": [503, 996.4], "width": 96, "hinge": [456, 996], "opens_into": "entry", "entrance": true },
+    { "id": "d-bed", "type": "door", "wall": "w5", "at": [445.9, 691], "width": 74, "hinge": [446, 728], "opens_into": "bedroom" },
+    { "id": "d-child", "type": "door", "wall": "w16", "at": [554, 608.6], "width": 82, "hinge": [513, 608], "opens_into": "child" },
+    { "id": "d-living", "type": "door", "wall": "w17", "at": [839.2, 657], "width": 75, "hinge": [839, 695], "opens_into": "living" },
+    { "id": "d-kitchen", "type": "door", "wall": "w17", "at": [839.2, 786], "width": 74, "hinge": [839, 823], "opens_into": "hall" },
+    { "id": "d-bath", "type": "door", "wall": "w20", "at": [447, 819], "width": 58, "hinge": [447, 848], "opens_into": "hall" },
+    { "id": "d-store", "type": "door", "wall": "w20", "at": [448.1, 955], "width": 58, "hinge": [447, 984], "opens_into": "entry" },
+    { "id": "d-wc", "type": "door", "wall": "w22", "at": [668, 835.7], "width": 65, "hinge": [636, 835], "opens_into": "hall" },
+    { "id": "d-loggia", "type": "door", "wall": "w3", "at": [276, 320.5], "width": 63, "hinge": [245, 320], "opens_into": "bedroom", "glazed": true },
+    { "id": "win-loggia1", "type": "window", "wall": "w1", "at": [226, 195.5], "width": 220 },
+    { "id": "win-loggia2", "type": "window", "wall": "w2", "at": [80, 260], "width": 88 },
+    { "id": "win-bed", "type": "window", "wall": "w3", "at": [349, 320.5], "width": 82 },
+    { "id": "win-child", "type": "window", "wall": "w1", "at": [619, 195.5], "width": 131 },
+    { "id": "win-living", "type": "window", "wall": "w8", "at": [1187.5, 475], "width": 156 },
+    { "id": "win-kitchen", "type": "window", "wall": "w10", "at": [1290.5, 818], "width": 160 }
+   ],
+   "rooms": [
+    { "id": "loggia", "name": "Loggia", "type": "room", "polygon": [ "A", "B", "B2", "K0" ] },
+    { "id": "bedroom", "name": "Bedroom", "type": "bedroom", "polygon": [ "K", "X", "N", "I2", "I", "J" ] },
+    { "id": "child", "name": "Child's room", "type": "child", "polygon": [ "B", "C", [765.5, 319.5], "M", "M2", "L", "X", "B2" ] },
+    { "id": "living", "name": "Living room", "type": "living", "polygon": [ "M", "D", "Q", "P", "O", "M2" ] },
+    { "id": "kitchen", "name": "Kitchen", "type": "kitchen", "add": "all", "polygon": [ "P", "Q", "E", "F", "G", "S" ] },
+    { "id": "hall", "name": "Hall", "type": "hall", "polygon": [ "L", "O", "R", "T", "N1", "N" ] },
+    { "id": "entry", "name": "Entrance", "type": "hall", "polygon": [ "N1", "T", "U", "N2" ] },
+    { "id": "bath", "name": "Bathroom", "type": "bath", "add": "all", "polygon": [ "I2", "N", "Z", "Y" ] },
+    { "id": "store", "name": "Storage", "type": "closet", "polygon": [ "Y", "Z", "N2", "H" ] },
+    { "id": "wc", "name": "Second bathroom", "type": "wc", "add": "all", "polygon": [ "T", "V", "W", "U" ] }
+   ],
+   "fixed": [
+    { "type": "closet", "box": [349, 220, 390, 305] },
+    { "type": "closet", "box": [384, 336, 431, 452] },
+    { "type": "closet", "box": [155, 677, 357, 732] },
+    { "type": "closet", "box": [457, 220, 522, 331] },
+    { "type": "shelves", "box": [457, 448, 503, 603] },
+    { "type": "shelves", "box": [751, 344, 801, 603] },
+    { "type": "closet", "box": [561, 829, 610, 984] },
+    { "type": "washer", "box": [370, 848, 441, 900] },
+    { "type": "block", "box": [723, 841, 770, 911], "height": 0.9 },
+    { "type": "counter", "box": [846, 838, 905, 984] },
+    { "type": "counter", "box": [905, 922, 1264, 984] }
+   ]
+  }
+ ],
+ "assumptions": [
+  "The plan prints no dimensions. Sizes come from taking the three room doors as 0.8 m wide, so everything is approximate.",
+  "Ceiling height 2.7 m, window sills 0.9 m and door height 2.1 m are standard values.",
+  "The front door is drawn as a gap without a leaf. A door that opens inwards was added."
+ ],
+ "unsure": [
+  "The white space between the second bathroom and the kitchen looks like a service shaft. It is closed off."
+ ]
+}

@@ -1,0 +1,181 @@
+{
+  "id": "dark-and-moody",
+  "name": "Dark and moody",
+  "line": "Deep green, plum and midnight blue, leather and brass.",
+  "colours": {
+    "outside": "#232a28",
+    "wall_tops": "#101214",
+    "trim": "#26332d",
+    "doors": "#22302a",
+    "front_door": "#5a1f24",
+    "ceiling": "#39443d",
+    "wood": "#6b452b",
+    "dark_wood": "#3a2417",
+    "metal": "#c79a4e",
+    "cabinets": "#233440",
+    "kitchen": "#1f2f2a",
+    "worktop": "#1c1d1f",
+    "splash": "#2f4a40",
+    "bath": "#e6e1d6",
+    "bath_cabinet": "#3a2417",
+    "curtains": "#5a1f2b",
+    "leather": "#5c2f1a",
+    "lacquer": "#17130f",
+    "linen": "#cfc3ad",
+    "duvet": "#4a4d52",
+    "pots": "#2b2f33",
+    "towels": "#7c2f35",
+    "towels_2": "#c79a4e",
+    "lamps": "#ffd08a",
+    "lamp_shades": "#c79a4e",
+    "leaves": "#2f5233",
+    "leaves_2": "#4a6a3c",
+    "books": ["#6b1f24", "#29463c", "#b98a3f", "#2b3a52", "#8a5a34"]
+  },
+  "textiles": [
+    {
+      "main": "#2e4a40",
+      "accent": "#a87a2c",
+      "second": "#6b2430"
+    },
+    {
+      "main": "#3a3f58",
+      "accent": "#8a3a2c",
+      "second": "#b98a3f"
+    },
+    {
+      "main": "#5a2a38",
+      "accent": "#2f5a52",
+      "second": "#c79a4e"
+    }
+  ],
+  "floors": {
+    "default": {
+      "pattern": "herringbone",
+      "colour": "#553522"
+    },
+    "kitchen": {
+      "pattern": "checks",
+      "colour": "#c9c3b6",
+      "second": "#1e2022",
+      "size": "40 cm"
+    },
+    "bath": {
+      "pattern": "checks",
+      "colour": "#d5cfc2",
+      "second": "#1e2022",
+      "size": "20 cm"
+    },
+    "hall": {
+      "pattern": "checks",
+      "colour": "#c9c3b6",
+      "second": "#1e2022",
+      "size": "40 cm"
+    }
+  },
+  "walls": {
+    "default": {
+      "colour": "#33473d",
+      "low": {
+        "pattern": "frames",
+        "colour": "#2a3c33",
+        "height": "95 cm"
+      }
+    },
+    "living": {
+      "colour": "#2b4a3e",
+      "low": {
+        "pattern": "frames",
+        "colour": "#234035",
+        "height": "95 cm"
+      }
+    },
+    "dining": {
+      "pattern": "leaves",
+      "colour": "#4a2430",
+      "second": "#5e2f3b",
+      "third": "#7d5433"
+    },
+    "bedroom": {
+      "colour": "#34466b",
+      "low": {
+        "pattern": "frames",
+        "colour": "#2b3a5a",
+        "height": "95 cm"
+      }
+    },
+    "child": {
+      "colour": "#3c4a58"
+    },
+    "hall": {
+      "colour": "#3b3d42",
+      "low": {
+        "pattern": "frames",
+        "colour": "#2f3135",
+        "height": "95 cm"
+      }
+    },
+    "kitchen": {
+      "colour": "#3a4540"
+    },
+    "bath": {
+      "colour": "#46525a",
+      "low": {
+        "pattern": "tiles",
+        "colour": "#24533f",
+        "height": "150 cm"
+      }
+    }
+  },
+  "rugs": [
+    {
+      "pattern": "persian",
+      "colours": ["#7a1f26", "#1f2c44", "#c9a25a"]
+    },
+    {
+      "pattern": "persian",
+      "colours": ["#22324a", "#7a1f26", "#c9a25a"]
+    }
+  ],
+  "art": {
+    "pattern": "portraits",
+    "colours": ["#2a2119", "#c9a27a", "#6b2430", "#8a8a6a"]
+  },
+  "light": {
+    "day": "#ffe9cc",
+    "strength": 1.02
+  },
+  "makes": {
+    "sofa": "buttoned",
+    "armchair": "club",
+    "coffee": "drum",
+    "bed": "tall",
+    "table": "heavy",
+    "lamp": "brass",
+    "pendant": "chandelier",
+    "ceiling": "globe",
+    "curtain": "heavy",
+    "wardrobe": "panelled",
+    "shelf": "ladder",
+    "art": "gilt",
+    "plant": "big"
+  },
+  "extras": [
+    {
+      "piece": "piano",
+      "rooms": ["living", "hall", "dining"]
+    },
+    {
+      "piece": "globe",
+      "rooms": ["living", "dining", "office"]
+    },
+    {
+      "piece": "drinks",
+      "rooms": ["dining", "living"]
+    },
+    {
+      "piece": "shelf",
+      "rooms": ["living", "bedroom"]
+    }
+  ]
+}

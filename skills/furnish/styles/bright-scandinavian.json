@@ -1,0 +1,158 @@
+{
+  "id": "bright-scandinavian",
+  "name": "Bright Scandinavian",
+  "line": "White boards, birch, sky blue and a wood stove.",
+  "colours": {
+    "rail": "#ffffff",
+    "outside": "#7d2a20",
+    "wall_tops": "#fbfaf7",
+    "trim": "#ffffff",
+    "doors": "#ffffff",
+    "front_door": "#f0c34a",
+    "ceiling": "#ffffff",
+    "wood": "#d9b685",
+    "dark_wood": "#b48d62",
+    "metal": "#2e3032",
+    "cabinets": "#fbfaf6",
+    "kitchen": "#f6f5f0",
+    "worktop": "#e0c49a",
+    "splash": "#ffffff",
+    "bath": "#ffffff",
+    "bath_cabinet": "#e0c49a",
+    "curtains": "#ffffff",
+    "leather": "#c89a68",
+    "lacquer": "#2e3032",
+    "linen": "#ffffff",
+    "duvet": "#ffffff",
+    "pots": "#ffffff",
+    "towels": "#ffffff",
+    "towels_2": "#5d8fb5",
+    "lamps": "#fff0cf",
+    "lamp_shades": "#ffffff",
+    "leaves": "#5c8a4c",
+    "leaves_2": "#8aae63",
+    "books": ["#5d8fb5", "#f0c34a", "#ffffff", "#e6a79a", "#33505f"]
+  },
+  "textiles": [
+    {
+      "main": "#cfd9d8",
+      "accent": "#f2c84b",
+      "second": "#e6a79a"
+    },
+    {
+      "main": "#7f9fb5",
+      "accent": "#e6a79a",
+      "second": "#6b9ac0"
+    },
+    {
+      "main": "#6f93ad",
+      "accent": "#f2c84b",
+      "second": "#4f86b0"
+    }
+  ],
+  "floors": {
+    "default": {
+      "pattern": "boards",
+      "colour": "#dccbb0",
+      "size": "24 cm"
+    },
+    "kitchen": {
+      "pattern": "boards",
+      "colour": "#dccbb0",
+      "size": "24 cm"
+    },
+    "hall": {
+      "pattern": "checks",
+      "colour": "#ffffff",
+      "second": "#a9c3d3",
+      "size": "30 cm"
+    },
+    "bath": {
+      "pattern": "tiles",
+      "colour": "#f4f5f3",
+      "size": "10 cm",
+      "joint": "#5b6166"
+    }
+  },
+  "walls": {
+    "default": {
+      "colour": "#fbfaf6"
+    },
+    "bedroom": {
+      "colour": "#cfe0ea",
+      "low": {
+        "pattern": "planks",
+        "colour": "#fbfbf9",
+        "height": "100 cm"
+      }
+    },
+    "child": {
+      "pattern": "stripes",
+      "colour": "#fffdf6",
+      "second": "#f4d98a"
+    },
+    "hall": {
+      "colour": "#f7f7f3",
+      "low": {
+        "pattern": "planks",
+        "colour": "#ffffff",
+        "height": "120 cm"
+      }
+    },
+    "bath": {
+      "colour": "#e9f1f4",
+      "low": {
+        "pattern": "tiles",
+        "colour": "#ffffff",
+        "height": "150 cm",
+        "joint": "#7c858a"
+      }
+    }
+  },
+  "rugs": [
+    {
+      "pattern": "stripes",
+      "colours": ["#f7f4ec", "#4f86b0", "#f2c84b"]
+    },
+    {
+      "pattern": "lines",
+      "colours": ["#ffffff", "#2e3032", "#e6a79a"]
+    }
+  ],
+  "art": {
+    "pattern": "lines",
+    "colours": ["#ffffff", "#2e3032", "#4f86b0", "#f2c84b"]
+  },
+  "light": {
+    "day": "#f4faff",
+    "strength": 1.1
+  },
+  "makes": {
+    "sofa": "frame",
+    "armchair": "shell",
+    "coffee": "pair",
+    "bed": "spindle",
+    "table": "plain",
+    "lamp": "tripod",
+    "pendant": "layers",
+    "ceiling": "globe",
+    "nightstand": "stool",
+    "plant": "olive",
+    "shelf": "open",
+    "art": "pale"
+  },
+  "extras": [
+    {
+      "piece": "stove",
+      "rooms": ["living", "dining"]
+    },
+    {
+      "piece": "rocker",
+      "rooms": ["bedroom", "living"]
+    },
+    {
+      "piece": "baskets",
+      "rooms": ["bedroom", "living", "child"]
+    }
+  ]
+}

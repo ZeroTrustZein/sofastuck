@@ -1,0 +1,8 @@
+{
+  "name": "sofastuck",
+  "version": "0.1.0",
+  "description": "Will it fit? Give your assistant a floor plan and the size of a sofa or wardrobe, and see whether it stands in the room and can be carried in. Walk through the home in 3D, see it in other styles, change single rooms, and make a short video of it. Offline HTML pages, checked against the drawing.",
+  "author": { "name": "ZeroTrustZein" },
+  "license": "MIT",
+  "keywords": ["floor plan", "3d", "house", "apartment", "blueprint", "three.js", "furniture", "interior design", "moving", "video"]
+}

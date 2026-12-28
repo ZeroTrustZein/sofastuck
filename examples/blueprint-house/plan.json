@@ -1,0 +1,359 @@
+{
+ "version": 1,
+ "title": "Blueprint house, 1921",
+ "image": "plan.jpg",
+ "units": "px",
+ "scale": {
+  "source": "printed-dimensions",
+  "references": [
+   { "label": "overall width", "a": [112, 178], "b": [744, 178], "length": "36'-0\"" },
+   { "label": "overall depth", "a": [768, 200], "b": [768, 688], "length": "28'-0\"" }
+  ]
+ },
+ "heights": {
+  "ceiling": 2.6
+ },
+ "floors": [
+  {
+   "id": "first",
+   "name": "First floor",
+   "align": [116, 205],
+   "points": {
+    "A": [116.6, 204.9],
+    "B": [357.3, 204.9],
+    "C": [498.5, 204.9],
+    "D": [739, 204.9],
+    "E": [739, 682],
+    "F": [498.5, 682],
+    "G": [359.3, 682],
+    "H": [115.6, 682],
+    "K1": [116.6, 412.5],
+    "K2": [358.2, 412.5],
+    "P1": [357.8, 316.5],
+    "P2": [498.5, 316.5],
+    "L1": [358.1, 376.4],
+    "L2": [436, 376.4],
+    "L3": [436, 456],
+    "L4": [358.4, 456],
+    "BA": [116.6, 481.9],
+    "BB": [84, 481.9],
+    "BC": [84, 611.6],
+    "BD": [115.6, 611.6],
+    "S1": [436, 574],
+    "S2": [500, 574],
+    "N1": [272, 204.9],
+    "N2": [272, 120],
+    "N3": [428, 120],
+    "N4": [428, 204.9],
+    "R1": [739, 392],
+    "R2": [915, 392],
+    "R3": [915, 636],
+    "R4": [739, 636],
+    "O1": [356, 762],
+    "O2": [505, 762]
+   },
+   "walls": [
+    { "id": "north", "a": "A", "b": "D", "thickness": 8.5, "kind": "outer" },
+    { "id": "east", "a": "D", "b": "E", "thickness": 8.5, "kind": "outer" },
+    { "id": "south", "a": "E", "b": "H", "thickness": 8.5, "kind": "outer" },
+    { "id": "west1", "a": "H", "b": "BD", "thickness": 8.5, "kind": "outer" },
+    { "id": "bay1", "a": "BD", "b": "BC", "thickness": 8.5, "kind": "outer" },
+    { "id": "bay2", "a": "BC", "b": "BB", "thickness": 8.5, "kind": "outer" },
+    { "id": "bay3", "a": "BB", "b": "BA", "thickness": 8.5, "kind": "outer" },
+    { "id": "west2", "a": "BA", "b": "A", "thickness": 8.5, "kind": "outer" },
+    { "id": "mid1", "a": "B", "b": "G", "thickness": 8, "kind": "inner" },
+    { "id": "mid2", "a": "C", "b": "F", "thickness": 8, "kind": "inner" },
+    { "id": "kd", "a": "K1", "b": "K2", "thickness": 8, "kind": "inner" },
+    { "id": "pant", "a": "P1", "b": "P2", "thickness": 8, "kind": "inner" },
+    { "id": "clos1", "a": "L1", "b": "L2", "thickness": 8, "kind": "inner" },
+    { "id": "clos2", "a": "L2", "b": "L3", "thickness": 8, "kind": "inner" },
+    { "id": "clos3", "a": "L3", "b": "L4", "thickness": 8, "kind": "inner" },
+    { "id": "banister", "a": "L3", "b": "S1", "thickness": 4, "kind": "railing", "free_end": true },
+    { "id": "np1", "a": "N1", "b": "N2", "thickness": 4, "kind": "railing" },
+    { "id": "np2", "a": "N2", "b": "N3", "thickness": 4, "kind": "railing" },
+    { "id": "np3", "a": "N3", "b": "N4", "thickness": 4, "kind": "railing" },
+    { "id": "ep1", "a": "R1", "b": "R2", "thickness": 4, "kind": "railing" },
+    { "id": "ep2", "a": "R2", "b": "R3", "thickness": 4, "kind": "railing" },
+    { "id": "ep3", "a": "R3", "b": "R4", "thickness": 4, "kind": "railing" }
+   ],
+   "openings": [
+    { "id": "front", "type": "door", "wall": "south", "at": [430, 682], "width": 53, "hinge": [404, 683], "opens_into": "hall", "entrance": true },
+    { "id": "side1", "type": "window", "wall": "south", "at": [382, 682], "width": 26, "sill": 0.3 },
+    { "id": "side2", "type": "window", "wall": "south", "at": [479, 682], "width": 26, "sill": 0.3 },
+    { "id": "din1", "type": "window", "wall": "south", "at": [211, 682], "width": 46 },
+    { "id": "din2", "type": "window", "wall": "south", "at": [267, 682], "width": 47 },
+    { "id": "liv1", "type": "window", "wall": "south", "at": [595, 682], "width": 45 },
+    { "id": "liv2", "type": "window", "wall": "south", "at": [650, 682], "width": 49 },
+    { "id": "bayw1", "type": "window", "wall": "bay2", "at": [84, 503], "width": 20, "sill": 1.1 },
+    { "id": "bayw2", "type": "window", "wall": "bay2", "at": [84, 547], "width": 51, "sill": 1.1 },
+    { "id": "bayw3", "type": "window", "wall": "bay2", "at": [84, 591], "width": 20, "sill": 1.1 },
+    { "id": "kitw", "type": "window", "wall": "west2", "at": [116.6, 297], "width": 47, "sill": 1.1 },
+    { "id": "kitn1", "type": "window", "wall": "north", "at": [178, 204.9], "width": 46, "sill": 1.1 },
+    { "id": "kitn2", "type": "window", "wall": "north", "at": [233, 204.9], "width": 47, "sill": 1.1 },
+    { "id": "back", "type": "door", "wall": "north", "at": [316, 204.9], "width": 52, "hinge": [342, 205], "opens_into": "kitchen" },
+    { "id": "icedoor", "type": "window", "wall": "north", "at": [396, 204.9], "width": 30, "sill": 1.2 },
+    { "id": "pantw", "type": "window", "wall": "north", "at": [452, 204.9], "width": 35, "sill": 1.1 },
+    { "id": "seatw", "type": "window", "wall": "north", "at": [622, 204.9], "width": 55 },
+    { "id": "ew1", "type": "window", "wall": "east", "at": [739, 290], "width": 40 },
+    { "id": "ew2", "type": "window", "wall": "east", "at": [739, 338], "width": 37 },
+    { "id": "french", "type": "door", "wall": "east", "at": [739, 572], "width": 83, "style": "double", "glazed": true, "opens_into": "living" },
+    { "id": "pantd", "type": "door", "wall": "mid1", "at": [357.6, 284], "width": 41, "hinge": [357, 305], "opens_into": "pantry" },
+    { "id": "cellard", "type": "door", "wall": "mid1", "at": [357.9, 348], "width": 44, "hinge": [357, 370], "opens_into": "kitchen" },
+    { "id": "dinarch", "type": "passage", "wall": "mid1", "at": [359, 618], "width": 88, "head": 2.2 },
+    { "id": "livarch", "type": "passage", "wall": "mid2", "at": [498.5, 618], "width": 88, "head": 2.2 },
+    { "id": "swing", "type": "door", "wall": "kd", "at": [224, 412.5], "width": 48, "hinge": [248, 413], "opens_into": "dining" },
+    { "id": "closd", "type": "door", "wall": "clos3", "at": [398, 456], "width": 48, "hinge": [374, 456], "opens_into": "hall" }
+   ],
+   "rooms": [
+    {
+     "id": "kitchen",
+     "name": "Kitchen",
+     "type": "kitchen",
+     "polygon": [ "A", "B", "P1", "K2", "K1" ],
+     "printed": {
+      "size": [
+       "13'-3\"",
+       "11'-6\""
+      ]
+     }
+    },
+    {
+     "id": "dining",
+     "name": "Dining room",
+     "type": "dining",
+     "polygon": [ "K1", "K2", "G", "H", "BD", "BA" ],
+     "printed": {
+      "size": [
+       "13'-3\"",
+       "15'-0\""
+      ]
+     }
+    },
+    { "id": "bay", "name": "Buffet bay", "type": "room", "polygon": [ "BA", "BD", "BC", "BB" ] },
+    {
+     "id": "living",
+     "name": "Living room",
+     "type": "living",
+     "polygon": [ "C", "D", "E", "F" ],
+     "printed": {
+      "size": [
+       "13'-3\"",
+       "27'-0\""
+      ]
+     }
+    },
+    { "id": "pantry", "name": "Pantry", "type": "storage", "polygon": [ "B", "C", "P2", "P1" ] },
+    { "id": "cellar", "name": "Cellar stairs", "type": "storage", "polygon": [ "P1", "P2", [498.5, 370], [436, 370], "L2", "L1" ] },
+    { "id": "closet", "name": "Closet", "type": "closet", "polygon": [ "L1", "L2", "L3", "L4" ] },
+    { "id": "hall", "name": "Reception hall", "type": "hall", "polygon": [ "L4", "L3", "L2", [436, 370], [498.5, 370], "F", "G" ] },
+    { "id": "backporch", "name": "Back porch", "type": "porch", "polygon": [ "N1", "N2", "N3", "N4" ] },
+    {
+     "id": "sideporch",
+     "name": "Side porch",
+     "type": "porch",
+     "polygon": [ "R1", "R2", "R3", "R4" ],
+     "printed": {
+      "size": [
+       "10'-0\"",
+       "14'-0\""
+      ]
+     }
+    },
+    { "id": "frontporch", "name": "Front porch", "type": "porch", "polygon": [ "G", "F", "O2", "O1" ] }
+   ],
+   "fixed": [
+    { "type": "stairs", "path": [ [467, 574], [467, 372] ], "width": 55, "to_floor": "second" },
+    { "type": "counter", "box": [121, 210, 202, 240] },
+    { "type": "sink", "box": [134, 213, 172, 237] },
+    { "type": "range", "box": [272, 380, 324, 409] },
+    { "type": "block", "box": [333, 383, 354, 409], "height": 2.6 },
+    { "type": "fridge", "box": [372, 210, 420, 244] },
+    { "type": "counter", "box": [462, 214, 496, 312] },
+    { "type": "counter", "box": [89, 490, 112, 606] },
+    { "type": "fireplace", "box": [714, 392, 735, 497] },
+    { "type": "shelves", "box": [505, 210, 582, 230] },
+    { "type": "bench", "box": [584, 210, 660, 230] },
+    { "type": "shelves", "box": [662, 210, 734, 230] },
+    { "type": "column", "box": [348, 754, 364, 770] },
+    { "type": "column", "box": [497, 754, 513, 770] },
+    { "type": "column", "box": [893, 392, 909, 408] },
+    { "type": "column", "box": [893, 427, 909, 443] },
+    { "type": "column", "box": [893, 582, 909, 598] },
+    { "type": "column", "box": [893, 618, 909, 634] }
+   ]
+  },
+  {
+   "id": "second",
+   "name": "Second floor",
+   "align": [1041, 205],
+   "points": {
+    "a": [1084, 205],
+    "b": [1284.7, 205],
+    "c": [1426.8, 205],
+    "d": [1619.3, 205],
+    "e": [1619.3, 249.3],
+    "f": [1666.7, 249.3],
+    "g": [1666.7, 635],
+    "h": [1621.5, 635],
+    "i": [1621.5, 682.3],
+    "j": [1426.8, 682.3],
+    "k": [1284.7, 682.3],
+    "l": [1088.2, 682.3],
+    "m": [1088.2, 636.8],
+    "n": [1040.8, 636.8],
+    "o": [1040.8, 251.7],
+    "p": [1084, 251.7],
+    "q": [1040.8, 413.3],
+    "r": [1284.7, 413.3],
+    "s": [1040.8, 472.6],
+    "t": [1284.7, 472.6],
+    "u": [1426.8, 412.8],
+    "v": [1666.7, 412.8],
+    "w": [1426.8, 472.4],
+    "x": [1666.7, 472.4],
+    "y1": [1162.1, 413.3],
+    "y2": [1162.1, 472.6],
+    "z1": [1538.9, 412.8],
+    "z2": [1538.9, 472.4],
+    "ba": [1284.7, 314.8],
+    "bb": [1426.8, 314.8],
+    "na": [1284.7, 591],
+    "nb": [1426.8, 591]
+   },
+   "walls": [
+    { "id": "n", "a": "a", "b": "d", "thickness": 8.5, "kind": "outer" },
+    { "id": "ne1", "a": "d", "b": "e", "thickness": 8.5, "kind": "outer" },
+    { "id": "ne2", "a": "e", "b": "f", "thickness": 8.5, "kind": "outer" },
+    { "id": "ea", "a": "f", "b": "g", "thickness": 8.5, "kind": "outer" },
+    { "id": "se1", "a": "g", "b": "h", "thickness": 8.5, "kind": "outer" },
+    { "id": "se2", "a": "h", "b": "i", "thickness": 8.5, "kind": "outer" },
+    { "id": "so", "a": "i", "b": "l", "thickness": 8.5, "kind": "outer" },
+    { "id": "sw1", "a": "l", "b": "m", "thickness": 8.5, "kind": "outer" },
+    { "id": "sw2", "a": "m", "b": "n", "thickness": 8.5, "kind": "outer" },
+    { "id": "we", "a": "n", "b": "o", "thickness": 8.5, "kind": "outer" },
+    { "id": "nw1", "a": "o", "b": "p", "thickness": 8.5, "kind": "outer" },
+    { "id": "nw2", "a": "p", "b": "a", "thickness": 8.5, "kind": "outer" },
+    { "id": "hw", "a": "b", "b": "k", "thickness": 9.1, "kind": "inner" },
+    { "id": "he", "a": "c", "b": "j", "thickness": 8, "kind": "inner" },
+    { "id": "cl1", "a": "q", "b": "r", "thickness": 9.1, "kind": "inner" },
+    { "id": "cl2", "a": "s", "b": "t", "thickness": 8, "kind": "inner" },
+    { "id": "cl3", "a": "u", "b": "v", "thickness": 8, "kind": "inner" },
+    { "id": "cl4", "a": "w", "b": "x", "thickness": 8, "kind": "inner" },
+    { "id": "cd1", "a": "y1", "b": "y2", "thickness": 9.1, "kind": "inner" },
+    { "id": "cd2", "a": "z1", "b": "z2", "thickness": 9.1, "kind": "inner" },
+    { "id": "bathw", "a": "ba", "b": "bb", "thickness": 8, "kind": "inner" },
+    { "id": "nookw", "a": "na", "b": "nb", "thickness": 8, "kind": "inner" }
+   ],
+   "openings": [
+    { "id": "bnw", "type": "window", "wall": "n", "at": [1164, 205], "width": 52 },
+    { "id": "bathwin", "type": "window", "wall": "n", "at": [1356, 205], "width": 38, "sill": 1.2 },
+    { "id": "bne", "type": "window", "wall": "n", "at": [1547, 205], "width": 51 },
+    { "id": "wnw", "type": "window", "wall": "we", "at": [1040.8, 349], "width": 40 },
+    { "id": "wsw", "type": "window", "wall": "we", "at": [1040.8, 543], "width": 43 },
+    { "id": "wne", "type": "window", "wall": "ea", "at": [1666.7, 347], "width": 44 },
+    { "id": "wse", "type": "window", "wall": "ea", "at": [1666.7, 541], "width": 44 },
+    { "id": "ssw", "type": "window", "wall": "so", "at": [1165, 682.3], "width": 50 },
+    { "id": "sse", "type": "window", "wall": "so", "at": [1547, 682.3], "width": 51 },
+    { "id": "nook1", "type": "window", "wall": "so", "at": [1315, 682.3], "width": 26 },
+    { "id": "nook2", "type": "window", "wall": "so", "at": [1357, 682.3], "width": 42 },
+    { "id": "nook3", "type": "window", "wall": "so", "at": [1400, 682.3], "width": 26 },
+    { "id": "dnw", "type": "door", "wall": "hw", "at": [1284.7, 347], "width": 45, "hinge": [1285, 369], "opens_into": "bednw" },
+    { "id": "dsw", "type": "door", "wall": "hw", "at": [1284.7, 559.5], "width": 41, "hinge": [1285, 537], "opens_into": "bedsw" },
+    { "id": "dne", "type": "door", "wall": "he", "at": [1426.8, 347], "width": 45, "hinge": [1426, 369], "opens_into": "bedne" },
+    { "id": "dse", "type": "door", "wall": "he", "at": [1426.8, 559.5], "width": 41, "hinge": [1426, 537], "opens_into": "bedse" },
+    { "id": "dbath", "type": "door", "wall": "bathw", "at": [1315, 314.8], "width": 42, "hinge": [1294, 316], "opens_into": "bath" },
+    { "id": "dc1", "type": "door", "wall": "cl1", "at": [1102, 413.3], "width": 40, "hinge": [1082, 413], "opens_into": "bednw" },
+    { "id": "dc2", "type": "door", "wall": "cl2", "at": [1227, 472.6], "width": 38, "hinge": [1246, 473], "opens_into": "bedsw" },
+    { "id": "dc3", "type": "door", "wall": "cl4", "at": [1481, 472.4], "width": 38, "hinge": [1462, 473], "opens_into": "bedse" },
+    { "id": "dc4", "type": "door", "wall": "cl3", "at": [1593, 412.8], "width": 37, "hinge": [1612, 413], "opens_into": "bedne" },
+    { "id": "nookarch", "type": "passage", "wall": "nookw", "at": [1356, 591], "width": 98, "head": 2.2 }
+   ],
+   "rooms": [
+    {
+     "id": "bednw",
+     "name": "Bedroom 1",
+     "type": "bedroom",
+     "polygon": [ "a", "b", "r", "q", "o", "p" ],
+     "printed": {
+      "size": [
+       "13'-3\"",
+       "11'-6\""
+      ]
+     }
+    },
+    {
+     "id": "bedsw",
+     "name": "Bedroom 2",
+     "type": "bedroom",
+     "polygon": [ "s", "t", "k", "l", "m", "n" ],
+     "printed": {
+      "size": [
+       "13'-3\"",
+       "11'-6\""
+      ]
+     }
+    },
+    {
+     "id": "bedne",
+     "name": "Bedroom 3",
+     "type": "bedroom",
+     "polygon": [ "c", "d", "e", "f", "v", "u" ],
+     "printed": {
+      "size": [
+       "13'-3\"",
+       "11'-6\""
+      ]
+     }
+    },
+    {
+     "id": "bedse",
+     "name": "Bedroom 4",
+     "type": "child",
+     "polygon": [ "w", "x", "g", "h", "i", "j" ],
+     "printed": {
+      "size": [
+       "13'-3\"",
+       "11'-6\""
+      ]
+     }
+    },
+    {
+     "id": "bath",
+     "name": "Bathroom",
+     "type": "bath",
+     "polygon": [ "b", "c", "bb", "ba" ],
+     "printed": {
+      "size": [
+       "7'-6\"",
+       "6'-0\""
+      ]
+     }
+    },
+    { "id": "hall2", "name": "Upper hall", "type": "hall", "polygon": [ "ba", "bb", "nb", "na" ] },
+    { "id": "nook", "name": "Nook", "type": "room", "polygon": [ "na", "nb", "j", "k" ] },
+    { "id": "clo1", "name": "Closet 1", "type": "closet", "polygon": [ "q", "y1", "y2", "s" ] },
+    { "id": "clo2", "name": "Closet 2", "type": "closet", "polygon": [ "y1", "r", "t", "y2" ] },
+    { "id": "clo3", "name": "Closet 3", "type": "closet", "polygon": [ "u", "z1", "z2", "w" ] },
+    { "id": "clo4", "name": "Closet 4", "type": "closet", "polygon": [ "z1", "v", "x", "z2" ] }
+   ],
+   "fixed": [
+    { "type": "basin", "box": [1291, 221, 1317, 253] },
+    { "type": "bath", "box": [1382, 225, 1420, 306] },
+    { "type": "toilet", "box": [1346, 280, 1371, 312] },
+    { "type": "bench", "box": [1291, 652, 1420, 677] },
+    { "type": "block", "box": [1258, 385, 1280, 408], "height": 2.6 },
+    { "type": "block", "box": [1649, 415, 1662, 471], "height": 2.6 }
+   ]
+  }
+ ],
+ "assumptions": [
+  "Ceiling height 2.6 m on both floors, not shown on the plan",
+  "Window heights are guessed",
+  "The porches are shown with simple railings",
+  "The stairs down to the cellar are left out"
+ ],
+ "unsure": [
+  "The small opening behind the ice box is probably a door for ice deliveries; it is shown as a window",
+  "The second flight, up to an attic, is not modelled"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+  "plan": "../modern-flat/plan.json",
+  "room": "living",
+  "item": {
+    "name": "Three-seat sofa",
+    "kind": "sofa",
+    "width": "210 cm",
+    "depth": "88 cm",
+    "height": "70 cm",
+    "source": "made-up example"
+  }
+}

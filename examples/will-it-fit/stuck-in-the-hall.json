@@ -1,0 +1,12 @@
+{
+  "plan": "../blueprint-house/plan.json",
+  "room": "living",
+  "item": {
+    "name": "Sofa in one piece",
+    "kind": "sofa",
+    "width": "420 cm",
+    "depth": "80 cm",
+    "height": "70 cm",
+    "source": "made-up example"
+  }
+}
