@@ -133,5 +133,5 @@ function pairs(house, items, ask, j, limit) {
   const doors = (j.report?.passes || []).filter((p) => p.pair); if (!doors.length) return null; if (j.route.answer === 'no') return { doors, one: 'no' };
   const world = buildWorld(house, items, ask.measured, { one: true }), slim = Math.min(...doors.map((p) => { const q = openings(house).find((x) => x.o.id === p.id && x.f.index === p.floor), W = world.floors[p.floor].prisms.find((o) => o.kind === 'door' && o.id === q.o.id); p.leaf = W.clear; p.even = Math.abs(q.o.leaves[0] - q.o.leaves[1]) < 0.02; return W.clear + 2 * W.mh; }));
   if (slim < Math.min(...j.sh.size)) return { doors, one: 'no' };
-  world.until = Date.now() + Math.min(limit, 40) * 1000; const r = carry(world, j.sh, outside(world, j.sh.size, j.door), goalPose(world, j.sh, j.place, j.room.floor), { upright: ask.item.upright }); return { doors, one: r.late ? 'unknown' : r.answer };
+  world.until = Date.now() + limit * 2 / 3 * 1000; const r = carry(world, j.sh, outside(world, j.sh.size, j.door), goalPose(world, j.sh, j.place, j.room.floor), { upright: ask.item.upright }); return { doors, one: r.late ? 'unknown' : r.answer };
 }

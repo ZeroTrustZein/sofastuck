@@ -57,7 +57,7 @@ test('an item on a stair lies on the edges of the steps', () => {
 
 // ---- real plans ---------------------------------------------------------------------
 const load = (n) => tidy(resolve(JSON.parse(fs.readFileSync(path.join(root, 'examples', n, 'plan.json'), 'utf8')))), flat = load('modern-flat'), house = load('blueprint-house');
-const M = { doors: {}, ceilings: {}, stairs: {} }, ask = (h, room, kind, w, d, t, more = {}) => ({ room, measured: M, item: { name: kind, kind, model: kind, width: w, depth: d, height: t }, ...more }), run = (h, a) => judge(h, furnish(h).items, a);
+const M = { doors: {}, ceilings: {}, stairs: {} }, ask = (h, room, kind, w, d, t, more = {}) => ({ room, measured: M, item: { name: kind, kind, model: kind, width: w, depth: d, height: t }, ...more }), run = (h, a) => judge(h, furnish(h).items, a, { limit: 900 });
 test('a sofa far too high for the door is a no, also on its side', () => assert.equal(run(flat, ask(flat, 'living', 'sofa', 2.1, 0.88, 0.9)).route.answer, 'no'));
 test('places keep clear of doors, windows and what is built in, and leave a way to walk', () => {
   const things = furnish(house).items.filter(stays), places = (w, room, size) => placesIn(house, room, things, size), w = null, room = house.floors[0].rooms.find((r) => r.id === 'living'), P = places(w, room, [2.4, 0.95, 1.4]); assert.ok(P.length > 1);

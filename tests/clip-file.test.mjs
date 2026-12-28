@@ -10,8 +10,8 @@ import { writeMp4, readMp4 } from '../skills/walkthrough-video/scripts/clip/mp4.
 import { findBrowser } from '../skills/walkthrough-video/scripts/clip/browser.mjs';
 import { openPage, clipPage } from '../skills/walkthrough-video/scripts/clip/page.mjs';
 
-const tool = path.join(root, 'skills/walkthrough-video/scripts/clip.mjs'), clips = path.join(root, 'examples/clips'), flat = path.join(root, 'examples/modern-flat/home.html'), dir = fs.mkdtempSync(path.join(os.tmpdir(), 'clip-test-')); test.after(() => fs.rmSync(dir, { recursive: true, force: true }));
-const run = (args, env = process.env) => spawnSync(process.execPath, [tool, ...args], { encoding: 'utf8', env, timeout: 170000 });
+const tool = path.join(root, 'skills/walkthrough-video/scripts/clip.mjs'), clips = path.join(root, 'examples/clips'), flat = path.join(root, 'examples/modern-flat/home.html'), dir = fs.mkdtempSync(path.join(os.tmpdir(), 'clip-test-')); test.after(() => fs.rmSync(dir, { recursive: true, force: true, maxRetries: 10, retryDelay: 300 }));
+const run = (args, env = process.env) => spawnSync(process.execPath, [tool, ...args], { encoding: 'utf8', env, timeout: process.env.CI ? 1080000 : 170000 });
 const setup = Uint8Array.from([1, 100, 0, 42, 255, 225, 0, 0]), picture = (i) => ({ data: new Uint8Array(100 + i).fill(i), key: i % 60 === 0, at: i }), make = (n, more = {}) => writeMp4({ width: 1080, height: 1920, fps: 60, setup, samples: Array.from({ length: n }, (_, i) => picture(i)), ...more });
 
 test('an MP4 file says what is in it, and its index comes first', () => {

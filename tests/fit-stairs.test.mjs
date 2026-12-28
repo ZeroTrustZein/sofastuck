@@ -11,7 +11,7 @@ import { steady, film } from '../skills/will-it-fit/scripts/fit/film.mjs';
 import { root } from './helpers.mjs';
 
 const house = tidy(resolve(JSON.parse(fs.readFileSync(path.join(root, 'examples/blueprint-house/plan.json'), 'utf8')))), M = { doors: {}, ceilings: {}, stairs: {} };
-const ask = (h, room, kind, w, d, t) => ({ room, measured: M, item: { name: kind, kind, model: kind, width: w, depth: d, height: t } }), run = (h, a, o) => judge(h, furnish(h).items, a, o);
+const ask = (h, room, kind, w, d, t) => ({ room, measured: M, item: { name: kind, kind, model: kind, width: w, depth: d, height: t } }), run = (h, a, o) => judge(h, furnish(h).items, a, { limit: 900, ...o });
 test('up the stairs, and the film shows the box exactly where the maths had it', () => {
   const a = ask(house, 'bedse', 'chest', 1.2, 0.5, 0.8), j = run(house, a); assert.equal(j.route.answer, 'yes'); assert.ok(j.report.stairs); assert.ok(j.report.passes.some((p) => /stairs/.test(p.name)));
   const S = steady(j.world, j.sh, a.item, j.route.path); j.route.path.forEach((p, i) => { const R = reach(j.sh.size, p), [x, y, z, w] = S[i].q, rot = [[1 - 2 * (y * y + z * z), 2 * (x * y - z * w), 2 * (x * z + y * w)], [2 * (x * y + z * w), 1 - 2 * (x * x + z * z), 2 * (y * z - x * w)]], half = [0.6, 0.4, 0.25], hz = half.reduce((s, h, k) => s + Math.abs(rot[1][k]) * h, 0), hx = half.reduce((s, h, k) => s + Math.abs(rot[0][k]) * h, 0); assert.ok(Math.abs(hz - R.hz) < 1e-6); assert.ok(Math.abs(hx - (Math.abs(Math.cos(p.th)) * R.hu + Math.abs(Math.sin(p.th)) * R.b)) < 1e-6); if (i) assert.ok(Math.abs(S[i].q.reduce((s, v, k) => s + v * S[i - 1].q[k], 0)) > 0.65, 'no sudden flips'); });

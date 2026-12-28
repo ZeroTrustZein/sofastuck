@@ -9,12 +9,19 @@ jobs:
       matrix:
         os: [ubuntu-latest, macos-latest, windows-latest]
         node: [18, 24]
+        part: [rules, clip]
     runs-on: ${{ matrix.os }}
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with:
           node-version: ${{ matrix.node }}
-      - run: node --test tests/*.test.mjs
+      - name: Everything but the real clip
+        if: matrix.part == 'rules'
+        run: node --test $(ls tests/*.test.mjs | grep -v clip-file)
+        shell: bash
+      - name: Draw a real clip in a browser, without a graphics card
+        if: matrix.part == 'clip'
+        run: node --test tests/clip-file.test.mjs
         shell: bash
